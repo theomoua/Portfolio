@@ -9,8 +9,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:'Outfit',system-
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
 a{color:inherit;text-decoration:none}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:18px clamp(16px,4vw,56px)}
-.logo{font-weight:800;font-size:1.5rem;letter-spacing:-.03em;line-height:1}
-.logo span{color:var(--blue)}
+.logo{display:block;width:64px;flex:0 0 auto;line-height:0}
+.logo img{display:block;width:100%;height:auto}
 nav{display:flex;gap:10px;align-items:center}
 .nav-link{position:relative;display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:8px 10px;font-weight:700;text-align:center}
 .nav-link::after{content:"";position:absolute;left:10px;right:10px;bottom:5px;height:2px;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
@@ -348,7 +348,8 @@ footer h2{color:var(--paper);font-size:clamp(2rem,5vw,4rem);letter-spacing:-.04e
  .footer-meta{align-items:flex-start;flex-direction:column}
 }
 @media (min-width:721px) and (max-width:960px){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:380px){header{flex-wrap:nowrap;gap:4px;padding-right:8px;padding-left:8px}.logo{font-size:1.3rem}header nav{gap:1px}.nav-link{padding:6px 4px;font-size:.72rem}.cv-header{font-size:.72rem;padding:8px 8px}.btn{font-size:.7rem;padding:10px 8px}.hex{padding:10px 16px}}
+@media (max-width:720px){.logo{width:54px}}
+@media (max-width:380px){header{flex-wrap:nowrap;gap:4px;padding-right:8px;padding-left:8px}.logo{width:48px}header nav{gap:1px}.nav-link{padding:6px 4px;font-size:.72rem}.cv-header{font-size:.72rem;padding:8px 8px}.btn{font-size:.7rem;padding:10px 8px}.hex{padding:10px 16px}}
 @media (max-width:420px){.poster-carousel-item{flex-basis:min(82vw,300px)}}
 @media (max-width:480px){.error-theme-toggle{top:16px;right:16px}}
 @media (min-width:961px){.poster-deck-card{width:clamp(190px,34cqw,230px)}.poster-artwork-card-1{--spread-x:-36cqw;--spread-angle:-4deg}.poster-artwork-card-3{--spread-x:36cqw;--spread-angle:4deg}}

@@ -12,6 +12,9 @@ try{
 
 function applyTheme(theme){
  themeRoot.dataset.theme=theme;
+ document.querySelectorAll('.logo img[data-light-src][data-dark-src]').forEach(logo=>{
+  logo.src=theme==='dark'?logo.dataset.darkSrc:logo.dataset.lightSrc;
+ });
  if(!themeToggle)return;
  const nextTheme=theme==='dark'?'light':'dark';
  const label=`Basculer en mode ${nextTheme==='dark'?'nuit':'jour'}`;
